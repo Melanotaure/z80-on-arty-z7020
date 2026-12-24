@@ -1,0 +1,15 @@
+# Dossier de projet Vivado (recréé par scripts/create_project.tcl)
+vivado_z80/
+
+# Journaux, caches et fichiers temporaires Vivado
+.Xil/
+*.jou
+*.log
+*.str
+*.dmp
+*.pb
+*.wdb
+vivado*.backup.jou
+vivado*.backup.log
+webtalk*
+usage_statistics_webtalk.*
